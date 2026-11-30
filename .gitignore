@@ -1,24 +1,6 @@
-
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-
-# Virtual environment
 .venv/
-venv/
-
-# Environment variables
+__pycache__/
+*.pyc
+codesentry.db
+codesentry_report.json
 .env
-.env.*
-
-# Database
-*.db
-*.sqlite3
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
